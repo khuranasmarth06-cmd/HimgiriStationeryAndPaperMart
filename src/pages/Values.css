@@ -1,0 +1,40 @@
+.values-grid article {
+  padding: 25px 24px;
+  border-left: 1px solid #d7d3cd
+}
+
+.values-grid h3 {
+  margin-top: 24px
+}
+
+.values-grid p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 0
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px
+}
+
+.values-grid article {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 30px
+}
+
+.values-grid h3 {
+  font: 500 24px var(--serif)
+}
+
+.values-feature .split-photo {
+  background-image: url('/img/shelf.jpg')
+}
+
+@media(max-width:760px) {
+  .values-grid {
+    grid-template-columns: 1fr
+  }
+}

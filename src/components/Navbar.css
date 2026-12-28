@@ -1,0 +1,17 @@
+header{height:88px;position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:rgba(255,255,255,.97);border-bottom:1px solid rgba(0,0,0,.05);backdrop-filter:blur(12px)}
+.brand-lockup img{height:61px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:30px}
+nav a{text-decoration:none;color:#55565a;font-size:13px;font-weight:600;transition:color .2s}
+nav a:hover,nav a.active{color:var(--red)}
+.menu{display:none;border:0;background:none;font-size:25px;color:var(--red)}
+@media(max-width:1050px) {
+  header{padding:0 5%}
+  nav{gap:17px}
+}
+@media(max-width:760px) {
+  header{height:75px}
+  .brand-lockup img{height:49px}
+  .menu{display:block}
+  nav{display:none;position:absolute;top:75px;left:0;right:0;background:#fff;padding:20px 7% 25px;align-items:flex-start;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+}

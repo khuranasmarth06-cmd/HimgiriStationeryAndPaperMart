@@ -1,0 +1,9 @@
+.vision-pillars {
+    background: var(--paper);
+    border-block: 1px solid var(--line)
+}
+
+.vision-pillars .section-pad {
+    padding-top: 75px;
+    padding-bottom: 75px
+}
